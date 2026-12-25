@@ -50,6 +50,7 @@ Leader キーは `Space` に設定。
 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | カラースキーム (Mocha) |
 | [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) | ステータスライン |
 | [nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) | ファイルエクスプローラー |
+| [barbar.nvim](https://github.com/romgrk/barbar.nvim) | 開いているバッファを画面上部にタブとして表示 |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | ファジーファインダー |
 | [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | シンタックスハイライト / インデント |
 | [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | LSP クライアント設定 (lua_ls, ts_ls, pyright) |
@@ -84,6 +85,15 @@ Leader キーは `Space` に設定。
 | `<leader>sh` | Normal | 横分割 |
 | `<leader>se` | Normal | 分割サイズ均等化 |
 | `<leader>sx` | Normal | 現在の分割を閉じる |
+
+### バッファ (barbar)
+
+開いているファイルは画面上部にタブとして並ぶ。ツリーや Telescope からは `Enter` で開く（`Ctrl+t` は別のタブページを作るので、ツリーは引き継がれない）。
+
+| キー | モード | 説明 |
+|---|---|---|
+| `Shift+h` / `Shift+l` | Normal | 前/次のバッファへ移動（ツリー内では nvim-tree のキーが優先） |
+| `<leader>x` | Normal | バッファを閉じる（ウィンドウの配置は維持） |
 
 ### 編集
 
